@@ -1,0 +1,10 @@
+{
+  "name": "Topper's Point",
+  "short_name": "Topper's Point",
+  "description": "Learn Today. Lead Tomorrow. Premier coaching institute portal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary"
+}

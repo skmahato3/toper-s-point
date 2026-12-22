@@ -1,0 +1,6 @@
+{
+  "name": "Topper's Point",
+  "description": "Topper's Point — Learn Today. Lead Tomorrow. Premier coaching institute for competitive exams, programming, AI, computer courses, school academics, and career readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
